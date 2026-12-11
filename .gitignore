@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Secrets — nunca en el repo
+.env
+.env.*
+!.env.example
+
+# Local state
+*.local.json
+probe_candidates.json
+
+# Internal workflow files (live locally, never published)
+HANDOFF.md
+PLAN.md
+DOGLOG.md
